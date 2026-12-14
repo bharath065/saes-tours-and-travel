@@ -1,0 +1,75 @@
+{
+  "brand": {
+    "name": "SAES",
+    "subtitle": "യാത്ര & അവധിക്കാലം",
+    "tagline": "ഇന്ത്യയിൽ നിന്ന് ലോകത്തിലെ എവിടേക്കും."
+  },
+  "nav": {
+    "home": "ഹോം",
+    "destinations": "ലക്ഷ്യസ്ഥാനങ്ങൾ",
+    "packages": "പാക്കേജുകൾ",
+    "groupTours": "ഗ്രൂപ്പ് ടൂറുകൾ",
+    "services": "സേവനങ്ങൾ",
+    "offers": "ഓഫറുകൾ",
+    "about": "ഞങ്ങളെക്കുറിച്ച്",
+    "account": "അക്കൗണ്ട്",
+    "dashboard": "ഡാഷ്ബോർഡ്",
+    "planTrip": "യാത്ര പ്ലാൻ ചെയ്യുക",
+    "search": "തിരയുക"
+  },
+  "hero": {
+    "exploreDestination": "ലക്ഷ്യസ്ഥാനം കാണുക",
+    "planTrip": "യാത്ര പ്ലാൻ ചെയ്യുക",
+    "slideOf": "/",
+    "autoplay": "ഓട്ടോപ്ലേ"
+  },
+  "search": {
+    "tabs": {
+      "flights": "ഫ്ലൈറ്റുകൾ",
+      "hotels": "ഹോട്ടലുകൾ",
+      "packages": "പാക്കേജുകൾ",
+      "trains": "ട്രെയിനുകൾ",
+      "buses": "ബസുകൾ",
+      "cruises": "ക്രൂയിസുകൾ",
+      "groupTours": "ഗ്രൂപ്പ് ടൂറുകൾ"
+    },
+    "from": "എവിടെ നിന്ന്",
+    "to": "എവിടേക്ക്",
+    "destination": "ലക്ഷ്യസ്ഥാനം",
+    "departureDate": "പുറപ്പെടുന്ന തീയതി",
+    "checkIn": "ചെക്ക്-ഇൻ",
+    "checkOut": "ചെക്ക്-ഔട്ട്",
+    "travellers": "യാത്രക്കാർ",
+    "rooms": "മുറികൾ",
+    "guests": "അതിഥികൾ",
+    "preferredMonth": "മാസം",
+    "budgetRange": "ബജറ്റ്",
+    "searchButton": "യാത്രകൾ തിരയുക",
+    "anyMonth": "ഏത് മാസവും",
+    "anyBudget": "ഏത് ബജറ്റും"
+  },
+  "sections": {
+    "discoverWorld": "ലോകം കണ്ടെത്തുക",
+    "discoverSubtitle": "ഓരോ സ്ഥലത്തിനും ഒരു കഥയുണ്ട്.",
+    "worldYours": "ലോകം നിങ്ങളുടേതാണ്",
+    "worldSubtitle": "ഇന്ത്യയുടെ സൗന്ദര്യത്തിൽ നിന്ന് ലോകത്തിന്റെ അത്ഭുതങ്ങളിലേക്ക്.",
+    "travelBeyond": "പ്രതീക്ഷകൾക്കപ്പുറം യാത്ര",
+    "trendingPackages": "ട്രെൻഡിംഗ് പാക്കേജുകൾ",
+    "whySaes": "എന്തുകൊണ്ട് SAES",
+    "testimonials": "യാത്രക്കാരുടെ അനുഭവങ്ങൾ (മാതൃക)",
+    "nextAdventure": "നിങ്ങളുടെ അടുത്ത യാത്ര ഇവിടെ തുടങ്ങുന്നു.",
+    "nextAdventureSub": "നിങ്ങളുടെ സ്വപ്നയാത്രകൾ SAES യാഥാർത്ഥ്യമാക്കട്ടെ.",
+    "planHoliday": "യാത്ര പ്ലാൻ ചെയ്യുക",
+    "exploreDestinations": "സ്ഥലങ്ങൾ കാണുക"
+  },
+  "common": {
+    "viewDetails": "വിവരങ്ങൾ കാണുക",
+    "enquireNow": "അന്വേഷിക്കുക",
+    "bookNow": "ഇപ്പോൾ ബുക്ക് ചെയ്യുക",
+    "perPerson": "ഒരാൾക്ക്",
+    "perNight": "ഒരു രാത്രിക്ക്",
+    "clearFilters": "ഫിൽട്ടർ മാറ്റുക",
+    "demoNotice": "ഫ്രണ്ട്എൻഡ് ഡെമോ — മാതൃകാ വിവരങ്ങൾ",
+    "illustrativeCurrency": "മാതൃകാ നിരക്കുകൾ"
+  }
+}

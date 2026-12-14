@@ -1,0 +1,75 @@
+{
+  "brand": {
+    "name": "SAES",
+    "subtitle": "ప్రయాణం & సెలవులు",
+    "tagline": "భారతదేశం నుండి ప్రపంచంలో ఎక్కడికైనా."
+  },
+  "nav": {
+    "home": "హోమ్",
+    "destinations": "గమ్యస్థానాలు",
+    "packages": "ప్యాకేజీలు",
+    "groupTours": "గ్రూప్ టూర్లు",
+    "services": "సేవలు",
+    "offers": "ఆఫర్లు",
+    "about": "మా గురించి",
+    "account": "ఖాతా",
+    "dashboard": "డ్యాష్‌బోర్డ్",
+    "planTrip": "ట్రిప్ ప్లాన్ చేయండి",
+    "search": "వెతకండి"
+  },
+  "hero": {
+    "exploreDestination": "గమ్యస్థానాన్ని చూడండి",
+    "planTrip": "ట్రిప్ ప్లాన్ చేయండి",
+    "slideOf": "/",
+    "autoplay": "ఆటోప్లే"
+  },
+  "search": {
+    "tabs": {
+      "flights": "విమానాలు",
+      "hotels": "హోటళ్ళు",
+      "packages": "ప్యాకేజీలు",
+      "trains": "రైళ్లు",
+      "buses": "బస్సులు",
+      "cruises": "క్రూయిజ్‌లు",
+      "groupTours": "గ్రూప్ టూర్లు"
+    },
+    "from": "ఎక్కడ నుండి",
+    "to": "ఎక్కడికి",
+    "destination": "గమ్యస్థానం",
+    "departureDate": "బయలుదేరే తేదీ",
+    "checkIn": "చెక్-ఇన్",
+    "checkOut": "చెక్-అవుట్",
+    "travellers": "ప్రయాణికులు",
+    "rooms": "గదులు",
+    "guests": "అతిథులు",
+    "preferredMonth": "నెల",
+    "budgetRange": "బడ్జెట్",
+    "searchButton": "ప్రయాణాలు వెతకండి",
+    "anyMonth": "ఏ నెల అయినా",
+    "anyBudget": "ఏ బడ్జెట్ అయినా"
+  },
+  "sections": {
+    "discoverWorld": "ప్రపంచాన్ని అన్వేషించండి",
+    "discoverSubtitle": "ప్రతి గమ్యస్థానానికి ఒక కథ ఉంది.",
+    "worldYours": "ప్రపంచం మీ కోసం వేచి ఉంది",
+    "worldSubtitle": "భారతదేశం నుండి ప్రపంచంలోని అద్భుత ప్రదేశాలకు మీ తదుపరి ప్రయాణం.",
+    "travelBeyond": "అంచనాలకు మించిన ప్రయాణం",
+    "trendingPackages": "ట్రెండింగ్ ప్యాకేజీలు",
+    "whySaes": "SAES ఎందుకు",
+    "testimonials": "ప్రయాణికుల అనుభవాలు (నమూనా)",
+    "nextAdventure": "మీ తదుపరి సాహసం ఇక్కడే ప్రారంభమవుతుంది.",
+    "nextAdventureSub": "మీ ప్రయాణ కలలను SAES నిజం చేయనివ్వండి.",
+    "planHoliday": "సెలవును ప్లాన్ చేయండి",
+    "exploreDestinations": "గమ్యస్థానాలు చూడండి"
+  },
+  "common": {
+    "viewDetails": "వివరాలు చూడండి",
+    "enquireNow": "విచారించండి",
+    "bookNow": "బుక్ చేయండి",
+    "perPerson": "ఒక్కొక్కరికి",
+    "perNight": "ఒక రాత్రికి",
+    "clearFilters": "ఫిల్టర్లు తొలగించు",
+    "demoNotice": "ఫ్రంట్‌ఎండ్ డెమో — నమూనా డేటా",
+    "illustrativeCurrency": "నమూనా ధరలు"
+  }
+}

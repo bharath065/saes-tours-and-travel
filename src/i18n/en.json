@@ -1,0 +1,75 @@
+{
+  "brand": {
+    "name": "SAES",
+    "subtitle": "TRAVEL & HOLIDAYS",
+    "tagline": "From India to Anywhere in the World."
+  },
+  "nav": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "packages": "Packages",
+    "groupTours": "Group Tours",
+    "services": "Services",
+    "offers": "Offers",
+    "about": "About",
+    "account": "Account",
+    "dashboard": "Dashboard",
+    "planTrip": "Plan Your Trip",
+    "search": "Search"
+  },
+  "hero": {
+    "exploreDestination": "Explore Destination",
+    "planTrip": "Plan Your Trip",
+    "slideOf": "of",
+    "autoplay": "Autoplay"
+  },
+  "search": {
+    "tabs": {
+      "flights": "Flights",
+      "hotels": "Hotels",
+      "packages": "Packages",
+      "trains": "Trains",
+      "buses": "Buses",
+      "cruises": "Cruises",
+      "groupTours": "Group Tours"
+    },
+    "from": "From",
+    "to": "To",
+    "destination": "Destination",
+    "departureDate": "Departure Date",
+    "checkIn": "Check-in",
+    "checkOut": "Check-out",
+    "travellers": "Travellers",
+    "rooms": "Rooms",
+    "guests": "Guests",
+    "preferredMonth": "Preferred Month",
+    "budgetRange": "Budget Range",
+    "searchButton": "Search Journeys",
+    "anyMonth": "Any Month",
+    "anyBudget": "Any Budget"
+  },
+  "sections": {
+    "discoverWorld": "DISCOVER THE WORLD",
+    "discoverSubtitle": "Every destination has a story. Find the one that belongs to you.",
+    "worldYours": "THE WORLD IS YOURS TO EXPLORE",
+    "worldSubtitle": "From the landscapes of India to the world's most extraordinary destinations, discover where your next journey begins.",
+    "travelBeyond": "TRAVEL BEYOND EXPECTATIONS",
+    "trendingPackages": "TRENDING JOURNEYS",
+    "whySaes": "WHY CHOOSE SAES",
+    "testimonials": "TRAVELLER STORIES (SAMPLE)",
+    "nextAdventure": "YOUR NEXT ADVENTURE STARTS HERE.",
+    "nextAdventureSub": "Let SAES turn your travel dreams into extraordinary experiences.",
+    "planHoliday": "Plan Your Holiday",
+    "exploreDestinations": "Explore Destinations"
+  },
+  "common": {
+    "viewDetails": "View Details",
+    "enquireNow": "Enquire Now",
+    "bookNow": "Book Now",
+    "perPerson": "per person",
+    "perNight": "per night",
+    "clearFilters": "Clear Filters",
+    "demoNotice": "Frontend Demonstration — Simulated data & local state",
+    "illustrativeCurrency": "Illustrative rates only"
+  }
+}

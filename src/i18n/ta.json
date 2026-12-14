@@ -1,0 +1,75 @@
+{
+  "brand": {
+    "name": "SAES",
+    "subtitle": "பயணம் & விடுமுறை",
+    "tagline": "இந்தியாவிலிருந்து உலகின் எந்த மூலைக்கும்."
+  },
+  "nav": {
+    "home": "முகப்பு",
+    "destinations": "இலக்குகள்",
+    "packages": "தொகுப்புகள்",
+    "groupTours": "குழு சுற்றுலா",
+    "services": "சேவைகள்",
+    "offers": "சலுகைகள்",
+    "about": "எங்களை பற்றி",
+    "account": "கணக்கு",
+    "dashboard": "டாஷ்போர்டு",
+    "planTrip": "பயணம் திட்டமிடு",
+    "search": "தேடு"
+  },
+  "hero": {
+    "exploreDestination": "இலக்கை ஆராய்க",
+    "planTrip": "பயணம் திட்டமிடு",
+    "slideOf": "/",
+    "autoplay": "தானியங்கி"
+  },
+  "search": {
+    "tabs": {
+      "flights": "விமானங்கள்",
+      "hotels": "ஹோட்டல்கள்",
+      "packages": "தொகுப்புகள்",
+      "trains": "ரயில்கள்",
+      "buses": "பேருந்துகள்",
+      "cruises": "கப்பல் பயணம்",
+      "groupTours": "குழு சுற்றுலா"
+    },
+    "from": "புறப்படும் இடம்",
+    "to": "சேரும் இடம்",
+    "destination": "இலக்கு",
+    "departureDate": "புறப்படும் தேதி",
+    "checkIn": "வருகை தேதி",
+    "checkOut": "வெளியேறும் தேதி",
+    "travellers": "பயணிகள்",
+    "rooms": "அறைகள்",
+    "guests": "விருந்தினர்கள்",
+    "preferredMonth": "விரும்பிய மாதம்",
+    "budgetRange": "பட்ஜெட்",
+    "searchButton": "பயணங்களை தேடு",
+    "anyMonth": "எந்த மாதமும்",
+    "anyBudget": "எந்த பட்ஜெட்டும்"
+  },
+  "sections": {
+    "discoverWorld": "உலகை கண்டறியுங்கள்",
+    "discoverSubtitle": "ஒவ்வொரு இடத்திற்கும் ஒரு கதை உண்டு. உங்களுக்கானதை தேர்ந்தெடுங்கள்.",
+    "worldYours": "உலகம் உங்கள் பயணத்திற்கானது",
+    "worldSubtitle": "இந்தியாவின் அழகிலிருந்து உலகின் அற்புத இடங்கள் வரை உங்கள் அடுத்த பயணம் இங்கே தொடங்குகிறது.",
+    "travelBeyond": "எதிர்பார்ப்புகளை தாண்டிய பயணம்",
+    "trendingPackages": "பிரபல தொகுப்புகள்",
+    "whySaes": "ஏன் SAES?",
+    "testimonials": "பயணிகள் அனுபவங்கள் (மாதிரி)",
+    "nextAdventure": "உங்கள் அடுத்த சாகசம் இங்கே தொடங்குகிறது.",
+    "nextAdventureSub": "உங்கள் பயண கனவுகளை SAES நனவாக்கட்டும்.",
+    "planHoliday": "விடுமுறையை திட்டமிடு",
+    "exploreDestinations": "இலக்குகளை பார்வையிடு"
+  },
+  "common": {
+    "viewDetails": "விவரம் காண்க",
+    "enquireNow": "விசாரிக்கவும்",
+    "bookNow": "முன்பதிவு செய்",
+    "perPerson": "நபர் ஒருவருக்கு",
+    "perNight": "ஒரு இரவுக்கு",
+    "clearFilters": "வடிகட்டியை அழி",
+    "demoNotice": "முன்பக்க செயல்விளக்கம் — மாதிரி தரவு",
+    "illustrativeCurrency": "மாதிரி மாற்று விகிதம்"
+  }
+}

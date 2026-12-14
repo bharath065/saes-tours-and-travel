@@ -1,0 +1,75 @@
+{
+  "brand": {
+    "name": "SAES",
+    "subtitle": "यात्रा और अवकाश",
+    "tagline": "भारत से दुनिया के किसी भी कोने तक।"
+  },
+  "nav": {
+    "home": "होम",
+    "destinations": "गंतव्य",
+    "packages": "पैकेज",
+    "groupTours": "ग्रुप टूर",
+    "services": "सेवाएं",
+    "offers": "ऑफ़र",
+    "about": "हमारे बारे में",
+    "account": "खाता",
+    "dashboard": "डैशबोर्ड",
+    "planTrip": "यात्रा की योजना बनाएं",
+    "search": "खोजें"
+  },
+  "hero": {
+    "exploreDestination": "गंतव्य देखें",
+    "planTrip": "यात्रा की योजना बनाएं",
+    "slideOf": "/",
+    "autoplay": "ऑटोप्ले"
+  },
+  "search": {
+    "tabs": {
+      "flights": "फ्लाइट्स",
+      "hotels": "होटल",
+      "packages": "पैकेज",
+      "trains": "ट्रेनें",
+      "buses": "बसें",
+      "cruises": "क्रूज़",
+      "groupTours": "ग्रुप टूर"
+    },
+    "from": "कहाँ से",
+    "to": "कहाँ तक",
+    "destination": "गंतव्य",
+    "departureDate": "प्रस्थान तिथि",
+    "checkIn": "चेक-इन",
+    "checkOut": "चेक-आउट",
+    "travellers": "यात्री",
+    "rooms": "कमरे",
+    "guests": "मेहमान",
+    "preferredMonth": "पसंदीदा महीना",
+    "budgetRange": "बजट",
+    "searchButton": "यात्राएं खोजें",
+    "anyMonth": "कोई भी महीना",
+    "anyBudget": "कोई भी बजट"
+  },
+  "sections": {
+    "discoverWorld": "दुनिया की खोज करें",
+    "discoverSubtitle": "हर गंतव्य की एक कहानी है। अपनी कहानी चुनें।",
+    "worldYours": "दुनिया आपकी खोज के लिए है",
+    "worldSubtitle": "भारत के परिदृश्यों से लेकर दुनिया के सबसे अद्भुत गंतव्यों तक, अपनी अगली यात्रा शुरू करें।",
+    "travelBeyond": "उम्मीदों से परे यात्रा",
+    "trendingPackages": "ट्रेंडिंग पैकेज",
+    "whySaes": "SAES क्यों चुनें",
+    "testimonials": "यात्री अनुभव (नमूना)",
+    "nextAdventure": "आपका अगला रोमांच यहीं से शुरू होता है।",
+    "nextAdventureSub": "SAES को अपने यात्रा सपनों को साकार करने दें।",
+    "planHoliday": "छुट्टियों की योजना बनाएं",
+    "exploreDestinations": "गंतव्य देखें"
+  },
+  "common": {
+    "viewDetails": "विवरण देखें",
+    "enquireNow": "पूछताछ करें",
+    "bookNow": "अभी बुक करें",
+    "perPerson": "प्रति व्यक्ति",
+    "perNight": "प्रति रात",
+    "clearFilters": "फ़िल्टर साफ़ करें",
+    "demoNotice": "फ़्रंटएंड डेमो — नमूना डेटा और स्थानीय स्थिति",
+    "illustrativeCurrency": "केवल उदाहरण दरें"
+  }
+}
